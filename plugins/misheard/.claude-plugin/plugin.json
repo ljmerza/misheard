@@ -1,6 +1,6 @@
 {
   "name": "misheard",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Corrects the names and terms voice dictation mishears before Claude reads your prompt, and learns new ones when you correct it",
   "author": {
     "name": "Leonardo Merza"

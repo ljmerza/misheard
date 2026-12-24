@@ -45,6 +45,10 @@ function formsPattern(forms: string[]): RegExp {
   return new RegExp(`(?<![\\w/.@#$\`=-])(?:${body.join('|')})(?![\\w/\`=-]|[.:]\\w)`, 'gi')
 }
 
+export function countForms(text: string, form: string): number {
+  return [...text.matchAll(formsPattern([form]))].length
+}
+
 export type Swap = { from: string; to: string }
 
 export function applyAlways(text: string, entries: Entry[]): { text: string; swaps: Swap[] } {
